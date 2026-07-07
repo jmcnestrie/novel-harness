@@ -1,0 +1,18 @@
+# One regex per line, case-insensitive. Lines starting with # ignored.
+# Extend freely: every tell you catch in review goes here so the lint
+# catches it next time for free.
+something shifted
+breath (he|she|they) didn.t know
+let out a breath
+couldn.t help but
+a mix of
+in that moment
+little did
+the weight of
+washed over
+steeled (him|her|them)sel(f|ves)
+a beat passed
+perhaps unsurprisingly
+palpable
+testament to
+there was a silence that
